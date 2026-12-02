@@ -1,0 +1,6 @@
+*
+!Dockerfile
+!app.py
+!grades.py
+!google_services.py
+!requirements.txt

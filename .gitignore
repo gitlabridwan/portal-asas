@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.xlsx
+*.csv
+service-account*.json
+credentials*.json
+backend/env.yaml
+backend/env.yml

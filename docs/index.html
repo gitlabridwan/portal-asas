@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portal Nilai ASAS</title>
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="frame">
+      <span class="mark" aria-hidden="true"></span>
+      <span class="school">SMA Embun Pagi Islamic School</span>
+      <span class="demo" id="demo-label" hidden>Data contoh</span>
+      <button class="signout" id="signout" type="button" hidden>Keluar</button>
+    </div>
+  </header>
+  <main class="frame">
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <p class="year" id="year" hidden></p>
+        <h1 id="title">Portal Nilai ASAS</h1>
+        <p>Lihat hasil asesmen per mata pelajaran.</p>
+      </div>
+    </section>
+    <section class="status" id="status" aria-labelledby="status-title">
+      <div role="status" aria-live="polite">
+        <h2 id="status-title">Memuat portal</h2>
+        <p id="status-detail"></p>
+      </div>
+      <div id="google-button" hidden></div>
+      <button id="retry" type="button" hidden>Muat ulang</button>
+    </section>
+    <div id="student" hidden>
+      <section class="profile" aria-label="Profil siswa dan periode">
+        <div class="identity">
+          <div class="avatar" id="initials" aria-hidden="true"></div>
+          <div>
+            <h2 class="name" id="name"></h2>
+            <p class="class" id="class" hidden></p>
+          </div>
+        </div>
+        <div class="period" id="single-period" hidden>
+          <span>Periode</span><strong id="period-text"></strong>
+        </div>
+        <div class="period" id="multiple-periods" hidden>
+          <label for="period">Periode</label>
+          <div class="select"><select id="period"></select></div>
+        </div>
+      </section>
+      <section class="grades" aria-labelledby="grades-title">
+        <div class="grades-head">
+          <h2 id="grades-title">Nilai mata pelajaran</h2>
+          <p class="summary" id="summary" aria-live="polite"></p>
+        </div>
+        <table aria-labelledby="grades-title">
+          <thead><tr><th scope="col">Mata pelajaran</th><th scope="col">Nilai</th></tr></thead>
+          <tbody id="scores"></tbody>
+        </table>
+      </section>
+    </div>
+    <noscript><p>Aktifkan JavaScript untuk membuka portal nilai.</p></noscript>
+  </main>
+  <footer class="frame">Portal akademik siswa</footer>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
