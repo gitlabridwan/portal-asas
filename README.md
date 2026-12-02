@@ -33,11 +33,11 @@ Jika file induk masih berlabel `.XLSX`, pilih **File → Simpan sebagai Google S
 | --- | --- |
 | Baris 6, kolom C | `Nama` |
 | Baris 6, kolom D | `Periode` |
-| Baris 6, mulai kolom E | Nama mata pelajaran |
-| Baris 6, sesudah mapel terakhir | `Email Siswa` |
+| `E6:R6` pada file sekolah | 14 judul mata pelajaran, dari PAI sampai Sejarah Lanjut |
+| `S6` pada file sekolah, sesudah mapel terakhir | `Email Siswa` |
 | Baris 7 dan seterusnya | Satu baris nilai per siswa untuk setiap periode |
 
-Baris kelompok seperti `Grade 10A` di kolom B atau C boleh dipertahankan. Jika ada kolom rekap, taruh `Email Siswa` sebelum kolom rekap. Untuk mapel baru, sisipkan kolom sebelum `Email Siswa`. Untuk siswa yang sama pada periode berbeda, ulangi nama dan emailnya serta gunakan label periode berbeda. `Kelas` atau `Rombel` bisa dipakai untuk mencatat kelas secara eksplisit. Jika siswa berpindah kelas, cantumkan `NIS` atau `NISN` yang sama di kedua baris. Biarkan sel nilai kosong untuk nilai yang belum diisi.
+Isi kolom S dengan email Google Workspace sekolah pada baris setiap siswa. Isi kolom D dengan periode penilaian yang berlaku. Baris kelompok seperti `Grade 10A` di kolom B atau C boleh dipertahankan. Jika ada kolom rekap, taruh `Email Siswa` sebelum kolom rekap. Untuk mapel baru, sisipkan kolom sebelum `Email Siswa`. Untuk siswa yang sama pada periode berbeda, ulangi nama dan emailnya serta gunakan label periode berbeda. `Kelas` atau `Rombel` bisa dipakai untuk mencatat kelas secara eksplisit. Jika siswa berpindah kelas, cantumkan `NIS` atau `NISN` yang sama di kedua baris. Biarkan sel nilai kosong untuk nilai yang belum diisi.
 
 Pertahankan setelan **Bagikan → Akses umum → Dibatasi**. Beri izin **Pelihat** ke akun layanan `asas-sheets-reader` yang dibuat pada langkah 3. Siswa memperoleh nilai melalui portal.
 
